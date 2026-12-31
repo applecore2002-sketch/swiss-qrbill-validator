@@ -1,0 +1,10 @@
+{
+  "name": "swiss-qrbill-validator",
+  "version": "1.0.0",
+  "type": "module",
+  "license": "MIT",
+  "exports": "./src/engine.js",
+  "scripts": {
+    "test": "node --test test/engine.test.mjs"
+  }
+}
